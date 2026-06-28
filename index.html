@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panesar Professional Services | Goraya</title>
+    <!-- Tailwind CSS for modern layout -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome for beautiful icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-section { display: none; }
+        .page-section.active { display: block; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans flex flex-col min-h-screen">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="bg-blue-900 text-white shadow-md sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa-solid font-bold text-2xl text-amber-400 fa-chart-pie"></i>
+                <span class="text-xl font-bold tracking-tight">Panesar Professional Services</span>
+            </div>
+            <div class="flex space-x-1 mt-2 sm:mt-0">
+                <button onclick="switchPage('home')" id="nav-home" class="px-3 py-2 rounded text-sm font-medium bg-blue-800 text-white">Home</button>
+                <button onclick="switchPage('services')" id="nav-services" class="px-3 py-2 rounded text-sm font-medium hover:bg-blue-800">Services</button>
+                <button onclick="switchPage('contact')" id="nav-contact" class="px-3 py-2 rounded text-sm font-medium hover:bg-blue-800">About & Contact</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="flex-grow max-w-6xl w-full mx-auto px-4 py-8">
+
+        <!-- PAGE 1: HOME -->
+        <section id="page-home" class="page-section active space-y-12">
+            <div class="bg-gradient-to-r from-blue-900 to-indigo-800 text-white rounded-2xl p-8 md:p-12 text-center shadow-lg">
+                <span class="bg-amber-400 text-blue-900 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide">Premium Business Solutions</span>
+                <h1 class="text-3xl md:text-5xl font-extrabold mt-4 mb-4">Complete Accounting, Tax & IT Solutions in Goraya</h1>
+                <p class="text-lg text-blue-100 max-w-2xl mx-auto mb-8">Backed by 18+ years of hands-on corporate finance, audit compliance, and enterprise software operations experience.</p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <button onclick="switchPage('services')" class="bg-amber-400 hover:bg-amber-500 text-blue-950 font-bold px-6 py-3 rounded-lg shadow-md transition">Explore Services</button>
+                    <a href="https://wa.me/917508897515?text=Hello%20Panesar%20Professional%20Services,%20I%20have%20a%20query." target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-6 py-3 rounded-lg shadow-md flex items-center gap-2 transition">
+                        <i class="fa-brands fa-whatsapp text-xl"></i> Instant WhatsApp Connect
+                    </a>
+                </div>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center text-blue-900 text-xl font-bold mb-4"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Taxation & Finance</h3>
+                    <p class="text-gray-600 text-sm">Expert management of Income Tax, GST filing, PF, ESI, and strategic balance sheet engineering for loans.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center text-blue-900 text-xl font-bold mb-4"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Custom Software</h3>
+                    <p class="text-gray-600 text-sm">Tailored ERP solutions designed for Pharma, Apparel, FMCG, and high-volume retail sectors.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center text-blue-900 text-xl font-bold mb-4"><i class="fa-solid fa-cloud"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Cloud & Web Hosting</h3>
+                    <p class="text-gray-600 text-sm">Subscription-based online/onsite web design, logos, cloud hosting, and robust security management.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 2: SERVICES -->
+        <section id="page-services" class="page-section space-y-8">
+            <div class="text-center max-w-2xl mx-auto">
+                <h2 class="text-3xl font-bold text-blue-900">Our Comprehensive Business Portfolio</h2>
+                <p class="text-gray-600 mt-2">Customized solutions built specifically for Sole Proprietorships, Partnerships, Small Businesses, and Corporate Houses.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Box 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-blue-900">
+                    <h3 class="text-xl font-bold text-blue-950 mb-3 flex items-center gap-2"><i class="fa-solid fa-scale-balanced text-blue-900"></i> Corporate Accounting & Taxation</h3>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>Income Tax Return (ITR) filing & statutory representations</li>
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>GST registration, e-invoicing, and systematic input-credit reconciliations</li>
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>PF & ESI calculation and compliance administration</li>
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>Auditing fieldwork support and precise Balance Sheet preparation</li>
+                    </ul>
+                </div>
+                <!-- Box 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-amber-400">
+                    <h3 class="text-xl font-bold text-blue-950 mb-3 flex items-center gap-2"><i class="fa-solid fa-gears text-amber-500"></i> Custom Industry Software (SaaS)</h3>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>Customized financial accounting software deployments</li>
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>Specialized ERP environments for Pharmacy and Drug stores</li>
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>Inventory tracking architectures for FMCG & Apparel sectors</li>
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>Day-to-day transaction automation and management insights</li>
+                    </ul>
+                </div>
+                <!-- Box 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-indigo-600">
+                    <h3 class="text-xl font-bold text-blue-950 mb-3 flex items-center gap-2"><i class="fa-solid fa-server text-indigo-600"></i> Web Infrastructure & Cloud Hosting</h3>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>Cloud Hosting and hybrid on-premises server setups</li>
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>Full web configuration alongside unique custom logo creations</li>
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>Flexible web subscription hosting plans backed by core security layouts</li>
+                    </ul>
+                </div>
+                <!-- Box 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-emerald-500">
+                    <h3 class="text-xl font-bold text-blue-950 mb-3 flex items-center gap-2"><i class="fa-solid fa-keyboard text-emerald-500"></i> Backend Operations & Data Processing</h3>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>High-volume error-free data entry and document archival operations</li>
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>Proactive AMC subscription renewals and tracking pipelines</li>
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>Clear digital balance sheet adjustments tailored for banking verification</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 3: CONTACT & ABOUT -->
+        <section id="page-contact" class="page-section space-y-8">
+            <div class="grid md:grid-cols-2 gap-8 items-start">
+                <div class="space-y-4">
+                    <h2 class="text-3xl font-bold text-blue-900">About Our Enterprise</h2>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        At <strong>Panesar Professional Services</strong> based in Goraya, we offer operational clarity to growing business models. Spearheaded by Amritpal Singh, our solutions merge critical financial compliance (Income Tax, GST, PF, Audits) with technical engineering capabilities including custom cloud hosting, domain alignment, and business workflows[span_1](start_span)[span_1](end_span).
+                    </p>
+                    <div class="p-4 bg-gray-100 rounded-xl space-y-3 text-sm">
+                        <p class="flex items-center gap-2"><i class="fa-solid fa-phone text-blue-900"></i> <strong>Call/WhatsApp:</strong> +91 75088 97515</p>
+                        <p class="flex items-center gap-2"><i class="fa-solid fa-envelope text-blue-900"></i> <strong>Email:</strong> amritpanesar1984@yahoo.com</p>
+                        <p class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-blue-900"></i> <strong>Primary Hub:</strong> Goraya, Punjab, India</p>
+                    </div>
+                </div>
+
+                <!-- GOOGLE MAPS DIRECTIONS DIRECT LINK -->
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-lg text-blue-950 mb-2">Find Our Hub Directions</h3>
+                    <div class="relative w-full h-64 bg-gray-200 rounded-lg overflow-hidden flex items-center justify-center text-center p-4">
+                        <div class="space-y-3 z-10">
+                            <i class="fa-solid fa-map-location-dot text-4xl text-blue-900 animate-bounce"></i>
+                            <p class="text-sm font-semibold text-gray-700">Goraya, Punjab Office Location Map Link</p>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Goraya+Punjab+India" target="_blank" class="inline-block bg-blue-900 hover:bg-blue-950 text-white font-medium text-xs px-4 py-2 rounded shadow transition">
+                                Open Directly In Google Maps <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+                            </a>
+                        </div>
+                        <div class="absolute inset-0 bg-opacity-10 bg-blue-900 pointer-events-none"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-400 py-6 text-center text-xs mt-auto">
+        <p>&copy; 2026 Panesar Professional Services at Goraya. All Rights Reserved.</p>
+    </footer>
+
+    <!-- INTERACTIVE SMART AI CHATBOT SYSTEM -->
+    <div class="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+        <!-- Chat Bubble Main Box -->
+        <div id="ai-chat-box" class="hidden w-80 bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden mb-3 transform transition duration-300">
+            <div class="bg-blue-900 text-white p-4 flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-2 h-2 bg-emerald-400 rounded-full animate-ping"></div>
+                    <span class="font-bold text-sm">Panesar Assistant (Active)</span>
+                </div>
+                <button onclick="toggleChat()" class="hover:text-gray-200"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <!-- Dynamic Query Interface -->
+            <div class="p-4 space-y-3 text-xs max-h-60 overflow-y-auto" id="chat-contents">
+                <p class="bg-gray-100 text-gray-700 p-2 rounded-lg">Hello! I am your quick routing assistant. Select what you need assistance with to instantly chat via WhatsApp:</p>
+                <button onclick="sendQuery('Income Tax & GST Compliance Enquiry')" class="w-full text-left bg-blue-50 hover:bg-blue-100 text-blue-900 font-medium p-2 rounded border border-blue-200 transition">📊 ITR / GST & Audit Solutions</button>
+                <button onclick="sendQuery('Custom Industry ERP Software Enquiry')" class="w-full text-left bg-blue-50 hover:bg-blue-100 text-blue-900 font-medium p-2 rounded border border-blue-200 transition">💻 Custom Software & SaaS</button>
+                <button onclick="sendQuery('Web Hosting & Domain Cloud Support')" class="w-full text-left bg-blue-50 hover:bg-blue-100 text-blue-900 font-medium p-2 rounded border border-blue-200 transition">🌐 Cloud Web Hosting & Design</button>
+            </div>
+        </div>
+        <!-- Launcher Icon Trigger Button -->
+        <button onclick="toggleChat()" class="bg-emerald-500 hover:bg-emerald-600 text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center text-2xl transition focus:outline-none">
+            <i class="fa-solid fa-comments"></i>
+        </button>
+    </div>
+
+    <!-- CORE INTERACTION SCRIPT -->
+    <script>
+        function switchPage(pageId) {
+            document.querySelectorAll('.page-section').forEach(section => section.classList.remove('active'));
+            document.getElementById('page-' + pageId).classList.add('active');
+            
+            document.querySelectorAll('nav button').forEach(btn => btn.classList.remove('bg-blue-800', 'text-white'));
+            document.getElementById('nav-' + pageId).classList.add('bg-blue-800', 'text-white');
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        }
+        function toggleChat() {
+            const chatBox = document.getElementById('ai-chat-box');
+            chatBox.classList.toggle('hidden');
+        }
+        function sendQuery(topic) {
+            const phoneNumber = "917508897515";
+            const message = encodeURIComponent("Hello Panesar Professional Services, I am looking for information regarding: " + topic);
+            window.open("https://wa.me/" + phoneNumber + "?text=" + message, '_blank');
+        }
+    </script>
+</body>
+  </html>
+                      
